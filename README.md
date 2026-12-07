@@ -87,3 +87,5 @@ Written down in [DESIGN.md](DESIGN.md) §11 and, one by one with what would reso
 ## Files
 
 [DESIGN.md](DESIGN.md) the theory and the spec map · [DECISIONS.md](DECISIONS.md) the ledger (generated) · [VALIDATION.md](VALIDATION.md) the receipt · [PROVENANCE.md](PROVENANCE.md) what was said and by whom · [L0_viability.hm](L0_viability.hm) and [L1_exchange.hm](L1_exchange.hm) the specs in the family's language · [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md) the register · [LICENSE](LICENSE) Apache-2.0.
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
